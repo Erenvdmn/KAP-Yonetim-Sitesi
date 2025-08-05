@@ -1,0 +1,159 @@
+.body {
+    background: #1a1d29;
+}
+
+.form-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #1a1d29;
+    padding: 24px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #ffffff;
+}
+
+.form-div .form {
+    background: #2a2f3f;
+    border-radius: 12px;
+    padding: 40px;
+    border: 1px solid #374151;
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    animation: fadeInUp 0.5s ease-out;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.form-div h2 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 24px;
+    line-height: 1.2;
+}
+
+.header {
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 24px;
+    color: #ffffff;
+    font-family: Georgia, serif;
+}
+
+.input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #374151;
+    border-radius: 6px;
+    background-color: #1f2937;
+    color: #ffffff;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+.input::placeholder {
+    color: #9ca3af;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    background-color: #2a2f3f;
+}
+
+.register-button {
+    width: 100%;
+    padding: 12px 16px;
+    background: #3b82f6;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    height: 44px;
+}
+
+.register-button:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+}
+
+.register-button:active {
+    transform: translateY(0);
+}
+
+.register-button:disabled {
+    background: #6b7280;
+    color: #9ca3af;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.register-button:disabled:hover {
+    background: #6b7280;
+    transform: none;
+}
+
+.register-button.secondary {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid #6b7280;
+}
+
+.register-button.secondary:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: #9ca3af;
+    transform: translateY(-1px);
+}
+
+.register-button:focus {
+    outline: 2px solid #3b82f6;
+    outline-offset: 2px;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media screen and (max-width: 520px) {
+    .form-div {
+        padding: 16px;
+    }
+
+    .form-div .form {
+        padding: 32px 24px;
+        border-radius: 10px;
+    }
+
+    .form-div h2,
+    .header {
+        font-size: 20px;
+    }
+
+    .input,
+    .register-button {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+
+    .register-button {
+        height: 42px;
+    }
+}

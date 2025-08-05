@@ -1,0 +1,71 @@
+.stock-container {
+    min-height: 100vh;
+    background: #1a1d29;
+    padding: 24px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #ffffff;
+}
+
+.stock-header {
+    margin-top: 70px;
+    margin-bottom: 32px;
+}
+
+.stock-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0 0 24px 0;
+}
+
+.stock-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #222430;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.stock-table th,
+.stock-table td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #2e2f3a;
+    color: #ffffff;
+}
+
+.stock-table th {
+    background-color: #2b2e3b;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stock-table tr:hover {
+    background-color: #2e313f;
+    transition: background-color 0.2s;
+}
+
+.back-to-fund-button {
+    background: rgb(1, 125, 1);
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-top: 20px;
+}
+
+.back-to-fund-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(6, 169, 0, 0.3);
+}
+
+.back-to-fund-button:active {
+    transform: translateY(0);
+}
